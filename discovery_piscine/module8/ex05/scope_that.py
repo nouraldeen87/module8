@@ -8,3 +8,4 @@ print(my_number)
 
 add_one(my_number)
 
+print(my_number)
