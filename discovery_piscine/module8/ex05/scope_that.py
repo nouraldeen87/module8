@@ -5,5 +5,4 @@ def add_one(value):
 
 number = 10
 print(f"Before calling add_one: {number}")
-add_one(number)
-print(f"After calling add_one (ignoring return value): {number}")
+print(f"After calling add_one (ignoring return value): {add_one(number)}")
