@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-def add_one(value):
-    value = value + 1
-    return value
+def add_one(number):
+    number += 1
 
-number = 10
-print(f"Before calling add_one: {number}")
-print(f"After calling add_one (ignoring return value): {add_one(number)}")
+my_number = 5
+
+print(my_number)
+
+add_one(my_number)
+
+print(my_number)
