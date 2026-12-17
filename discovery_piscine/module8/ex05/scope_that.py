@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 def add_one(number):
     number += 1
+    print(number)
 
 my_number = 5
 
